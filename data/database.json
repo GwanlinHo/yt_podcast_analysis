@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T06:30:19.447889",
+  "last_updated": "2026-12-02T00:00:06.019568",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4631,6 +4631,17 @@
       "created_at": "2026-12-01T00:00:05.740443",
       "source": "podcast",
       "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/dcb9f173-b156-4103-af5c-5e176b5bf7af/rssFileVip.mp3?timestamp=1796025770161"
+    },
+    "pc_c9456f76": {
+      "id": "pc_c9456f76",
+      "title": "EP1234｜黃仁勳聽證會前，台股先攻，大事能化小？熱門股反彈最適合調整部位，融資問題還沒解決，再遇回檔該怎麼辦？ft.AI達人 蔡明翰",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/5a65fa3a-9f9f-44c4-89eb-49713be44443",
+      "date": "20261201",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2026-12-02T00:00:03.577584",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/5a65fa3a-9f9f-44c4-89eb-49713be44443/rssFileVip.mp3?timestamp=1796113615631"
     }
   }
 }
