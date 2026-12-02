@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T06:30:18.924107",
+  "last_updated": "2026-12-02T22:03:18.157795",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4642,6 +4642,17 @@
       "created_at": "2026-12-02T00:00:03.577584",
       "source": "podcast",
       "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/5a65fa3a-9f9f-44c4-89eb-49713be44443/rssFileVip.mp3?timestamp=1796113615631"
+    },
+    "4c1CAVc7gEM": {
+      "id": "4c1CAVc7gEM",
+      "title": "EP719 | garmin run 21k 02:08:28",
+      "url": "https://www.youtube.com/watch?v=4c1CAVc7gEM",
+      "date": "20261202",
+      "channel": "股癌",
+      "status": "pending",
+      "created_at": "2026-12-02T22:03:00.155116",
+      "source": "youtube",
+      "audio_url": ""
     }
   }
 }
