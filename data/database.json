@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T06:30:26.396754",
+  "last_updated": "2026-12-05T00:00:05.153029",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4675,6 +4675,39 @@
       "created_at": "2026-12-04T00:00:03.250501",
       "source": "podcast",
       "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/dfc2b11e-03be-4a48-a0ff-e1bfb7ebd8a6/rssFileVip.mp3?timestamp=1796285550310"
+    },
+    "pc_c6f3d125": {
+      "id": "pc_c6f3d125",
+      "title": "EP1237｜8巨頭喊量子加密，比特幣暴跌，Open AI公布成長趨緩，股市回彈受阻？明年展望，AI沒泡沫，但可能停滯？ft.統一投顧總經理 廖婉婷",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/9c42d741-2a6f-4df9-90ab-03fd7d65e991",
+      "date": "20261204",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2026-12-05T00:00:02.852610",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/9c42d741-2a6f-4df9-90ab-03fd7d65e991/rssFileVip.mp3?timestamp=1796373177585"
+    },
+    "pc_1d3af4d5": {
+      "id": "pc_1d3af4d5",
+      "title": "584.【財經時事放大鏡】華倫巴菲特實踐價值投資穿越股災泡沫魔改波克夏 RIP",
+      "url": "https://open.firstory.fm/story/cmx7map1i071001xj4vz5hv45",
+      "date": "20261203",
+      "channel": "財報狗",
+      "status": "pending",
+      "created_at": "2026-12-05T00:00:03.941499",
+      "source": "podcast",
+      "audio_url": "https://sw.soundon.fm/p/HHZK1T/m.cdn.firstory.me/track/clcftm46z000201z45w1c47fi/cmx7map1i071001xj4vz5hv45/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclcftm46z000201z45w1c47fi%2Fcmx7map1i071101xj3zd53kir.mp3?v=1796306180086"
+    },
+    "pc_bb78fb79": {
+      "id": "pc_bb78fb79",
+      "title": "EP359. 少年 AI 股神投資信、亞馬遜加大 AI 戰力、股神巴菲特 RIP | M觀點",
+      "url": "https://player.soundon.fm/p/b8f5a471-f4f7-4763-9678-65887beda63a/episodes/5db76f7b-b9d4-4068-b9e2-1f0f5e338cf6",
+      "date": "20261203",
+      "channel": "M觀點",
+      "status": "pending",
+      "created_at": "2026-12-05T00:00:05.152444",
+      "source": "podcast",
+      "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/5db76f7b-b9d4-4068-b9e2-1f0f5e338cf6/rssFileVip.mp3?timestamp=1796371523763"
     }
   }
 }
