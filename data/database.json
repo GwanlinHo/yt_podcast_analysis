@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T06:30:21.295641",
+  "last_updated": "2026-12-06T00:00:05.449205",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4708,6 +4708,17 @@
       "created_at": "2026-12-05T00:00:05.152444",
       "source": "podcast",
       "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/5db76f7b-b9d4-4068-b9e2-1f0f5e338cf6/rssFileVip.mp3?timestamp=1796371523763"
+    },
+    "pc_e7ad4590": {
+      "id": "pc_e7ad4590",
+      "title": "EP1238｜今年3次大跌，用技術面操作最能躲過？黃仁勳事件未平息，反彈7000點能放心嗎？這些股票已經表態！ft.朱家泓. 林穎",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/b7cb0ed8-8e5a-4c8f-9f22-5bc081865a8b",
+      "date": "20261205",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2026-12-06T00:00:03.155768",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/b7cb0ed8-8e5a-4c8f-9f22-5bc081865a8b/rssFileVip.mp3?timestamp=1796454703549"
     }
   }
 }
