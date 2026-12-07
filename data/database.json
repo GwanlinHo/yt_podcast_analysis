@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T06:30:19.889254",
+  "last_updated": "2026-12-08T00:00:05.484784",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4730,6 +4730,39 @@
       "created_at": "2026-12-06T05:00:04.928479",
       "source": "youtube",
       "audio_url": ""
+    },
+    "pc_ee067fd5": {
+      "id": "pc_ee067fd5",
+      "title": "EP1239｜輝達財報不確定，訂單真延遲？國安加碼沒過關，台股難敵情緒亞洲最慘，失守年線！大跌大漲盤的操作節奏？ft.題材獵人 林漢偉",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/a2597336-869e-438f-8329-2f1aa32595ef",
+      "date": "20261207",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2026-12-08T00:00:03.201238",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/a2597336-869e-438f-8329-2f1aa32595ef/rssFileVip.mp3?timestamp=1796631728955"
+    },
+    "pc_1b6f9953": {
+      "id": "pc_1b6f9953",
+      "title": "585.【台股美股提款機】DRAM 產業：2027 年仍供不應求，2028 年風險上升",
+      "url": "https://open.firstory.fm/story/cmxc1e2kx068i01xqf4nc0t2o",
+      "date": "20261206",
+      "channel": "財報狗",
+      "status": "pending",
+      "created_at": "2026-12-08T00:00:04.270734",
+      "source": "podcast",
+      "audio_url": "https://sw.soundon.fm/p/HHZK1T/m.cdn.firstory.me/track/clcftm46z000201z45w1c47fi/cmxc1e2kx068i01xqf4nc0t2o/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclcftm46z000201z45w1c47fi%2Fcmxc1e2kx068j01xq4skggpiy.mp3?v=1796573416700"
+    },
+    "pc_ca963abc": {
+      "id": "pc_ca963abc",
+      "title": "EP360. 黃仁勳聽證會快評、加密貨幣的 AI 危機、如何成為 AI 高手 Ft. 海總理 | M觀點",
+      "url": "https://player.soundon.fm/p/b8f5a471-f4f7-4763-9678-65887beda63a/episodes/cdc79342-46ff-4ffc-80c5-aecb03170e8b",
+      "date": "20261207",
+      "channel": "M觀點",
+      "status": "pending",
+      "created_at": "2026-12-08T00:00:05.484178",
+      "source": "podcast",
+      "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/cdc79342-46ff-4ffc-80c5-aecb03170e8b/rssFileVip.mp3?timestamp=1796631079822"
     }
   }
 }
