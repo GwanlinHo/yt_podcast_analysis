@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T00:00:07.266074",
+  "last_updated": "2026-12-09T05:02:32.079076",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4759,7 +4759,7 @@
       "url": "https://player.soundon.fm/p/b8f5a471-f4f7-4763-9678-65887beda63a/episodes/cdc79342-46ff-4ffc-80c5-aecb03170e8b",
       "date": "20261207",
       "channel": "M觀點",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-08T00:00:05.484178",
       "source": "podcast",
       "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/cdc79342-46ff-4ffc-80c5-aecb03170e8b/rssFileVip.mp3?timestamp=1796631079822"
