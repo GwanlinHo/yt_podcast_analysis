@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T06:30:18.839239",
+  "last_updated": "2026-12-10T00:00:05.790490",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4774,6 +4774,17 @@
       "created_at": "2026-12-09T00:00:04.817447",
       "source": "podcast",
       "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/cefe79c7-2932-40c5-8238-6d5aeeddb2f7/rssFileVip.mp3?timestamp=1796721858853"
+    },
+    "pc_cdd29aaf": {
+      "id": "pc_cdd29aaf",
+      "title": "EP1241｜接近窒息量，用最悲觀的評估法，就不那麼悲觀了？再平衡的等待期，培養興趣、小額捐款也是一種投資！ft.型男股神 陳威良",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/868f334f-ee74-40d1-b8e8-2bb69ffa7667",
+      "date": "20261209",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2026-12-10T00:00:03.399064",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/868f334f-ee74-40d1-b8e8-2bb69ffa7667/rssFileVip.mp3?timestamp=1796819807328"
     }
   }
 }
