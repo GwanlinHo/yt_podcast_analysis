@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T06:30:19.022667",
+  "last_updated": "2026-12-12T00:00:05.655843",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4818,6 +4818,39 @@
       "created_at": "2026-12-11T00:00:06.464945",
       "source": "podcast",
       "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/86230e5d-81ef-48b6-914b-3cf2f0b128fa/rssFileVip.mp3?timestamp=1796890320354"
+    },
+    "pc_3135f98f": {
+      "id": "pc_3135f98f",
+      "title": "EP1243｜還是怕融資困難這題！Nscale停建資料中心，輝達只租不售策略，台積電缺工缺料，未來半年停滯難免，如何應對？操盤手 黃豐凱",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/2f68b59d-5e62-4019-a5ee-a0d6c4875e50",
+      "date": "20261211",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2026-12-12T00:00:03.205551",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/2f68b59d-5e62-4019-a5ee-a0d6c4875e50/rssFileVip.mp3?timestamp=1796980463876"
+    },
+    "pc_02df78b7": {
+      "id": "pc_02df78b7",
+      "title": "586.【財經時事放大鏡】AI 長鞭效應 x 資安Y2K x Qday",
+      "url": "https://open.firstory.fm/story/cmxhjrgbn07w801yid01d3ajq",
+      "date": "20261210",
+      "channel": "財報狗",
+      "status": "pending",
+      "created_at": "2026-12-12T00:00:04.324438",
+      "source": "podcast",
+      "audio_url": "https://sw.soundon.fm/p/HHZK1T/m.cdn.firstory.me/track/clcftm46z000201z45w1c47fi/cmxhjrgbn07w801yid01d3ajq/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclcftm46z000201z45w1c47fi%2Fcmxhjrgbn07w901yiemvb830b.mp3?v=1796906585997"
+    },
+    "pc_ffd9b8f7": {
+      "id": "pc_ffd9b8f7",
+      "title": "EP361. OpenAI 卡關危機、特斯拉 SPCX 談崩了、微軟的 AI 戰略、Muse 終於來台  | M觀點",
+      "url": "https://player.soundon.fm/p/b8f5a471-f4f7-4763-9678-65887beda63a/episodes/b6fa7137-ff19-429c-b83c-9e0096c220d6",
+      "date": "20261210",
+      "channel": "M觀點",
+      "status": "pending",
+      "created_at": "2026-12-12T00:00:05.655355",
+      "source": "podcast",
+      "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/b6fa7137-ff19-429c-b83c-9e0096c220d6/rssFileVip.mp3?timestamp=1796977415587"
     }
   }
 }
