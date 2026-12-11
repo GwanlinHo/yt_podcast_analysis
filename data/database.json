@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T00:00:05.655843",
+  "last_updated": "2026-12-12T05:03:56.306386",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4825,7 +4825,7 @@
       "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/2f68b59d-5e62-4019-a5ee-a0d6c4875e50",
       "date": "20261211",
       "channel": "兆華與股惑仔",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-12T00:00:03.205551",
       "source": "podcast",
       "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/2f68b59d-5e62-4019-a5ee-a0d6c4875e50/rssFileVip.mp3?timestamp=1796980463876"
@@ -4836,7 +4836,7 @@
       "url": "https://open.firstory.fm/story/cmxhjrgbn07w801yid01d3ajq",
       "date": "20261210",
       "channel": "財報狗",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-12T00:00:04.324438",
       "source": "podcast",
       "audio_url": "https://sw.soundon.fm/p/HHZK1T/m.cdn.firstory.me/track/clcftm46z000201z45w1c47fi/cmxhjrgbn07w801yid01d3ajq/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclcftm46z000201z45w1c47fi%2Fcmxhjrgbn07w901yiemvb830b.mp3?v=1796906585997"
@@ -4847,7 +4847,7 @@
       "url": "https://player.soundon.fm/p/b8f5a471-f4f7-4763-9678-65887beda63a/episodes/b6fa7137-ff19-429c-b83c-9e0096c220d6",
       "date": "20261210",
       "channel": "M觀點",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-12T00:00:05.655355",
       "source": "podcast",
       "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/b6fa7137-ff19-429c-b83c-9e0096c220d6/rssFileVip.mp3?timestamp=1796977415587"
