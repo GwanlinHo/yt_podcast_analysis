@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T05:00:22.363254",
+  "last_updated": "2026-12-13T05:07:35.721415",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4869,7 +4869,7 @@
       "url": "https://www.youtube.com/watch?v=kX-n_KAJIZU",
       "date": "20261212",
       "channel": "財女珍妮",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-13T05:00:19.492955",
       "source": "youtube",
       "audio_url": ""
@@ -4880,7 +4880,7 @@
       "url": "https://www.youtube.com/watch?v=3N-H85DUyNU",
       "date": "20261209",
       "channel": "財女珍妮",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-13T05:00:20.764254",
       "source": "youtube",
       "audio_url": ""
@@ -4891,7 +4891,7 @@
       "url": "https://www.youtube.com/watch?v=7WcEC1Vp2Mw",
       "date": "20261207",
       "channel": "財女珍妮",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-13T05:00:22.046017",
       "source": "youtube",
       "audio_url": ""
