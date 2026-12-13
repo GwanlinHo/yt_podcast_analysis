@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T05:00:23.210982",
+  "last_updated": "2026-12-14T05:08:44.659985",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4858,7 +4858,7 @@
       "url": "https://www.youtube.com/watch?v=n0L3iqDL2jg",
       "date": "20261212",
       "channel": "股癌",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-13T05:00:04.893939",
       "source": "youtube",
       "audio_url": ""
