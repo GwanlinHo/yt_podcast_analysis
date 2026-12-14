@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T00:00:07.415964",
+  "last_updated": "2026-12-15T05:03:50.221769",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4902,7 +4902,7 @@
       "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/7382ffae-1134-4d78-ac58-3f6a0a569a45",
       "date": "20261214",
       "channel": "兆華與股惑仔",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-15T00:00:05.102822",
       "source": "podcast",
       "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/7382ffae-1134-4d78-ac58-3f6a0a569a45/rssFileVip.mp3?timestamp=1797239963874"
@@ -4913,7 +4913,7 @@
       "url": "https://open.firstory.fm/story/cmxlzo66s01jv01zy7wu8e2do",
       "date": "20261213",
       "channel": "財報狗",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-15T00:00:06.160259",
       "source": "podcast",
       "audio_url": "https://sw.soundon.fm/p/HHZK1T/m.cdn.firstory.me/track/clcftm46z000201z45w1c47fi/cmxlzo66s01jv01zy7wu8e2do/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclcftm46z000201z45w1c47fi%2Fcmxlzo66t01jw01zydob8h37e.mp3?v=1797175228197"
