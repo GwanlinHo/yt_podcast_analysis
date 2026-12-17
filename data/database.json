@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T06:30:23.683714",
+  "last_updated": "2026-12-18T00:00:06.742573",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -4983,6 +4983,17 @@
       "created_at": "2026-12-17T05:00:19.238384",
       "source": "youtube",
       "audio_url": ""
+    },
+    "pc_9d351d8b": {
+      "id": "pc_9d351d8b",
+      "title": "EP1247｜川普G20釋出晶片善意，國安基金加碼至1兆，反彈有理如何延續？利空會有消化完的一天，誰會是活下來的公司？ft.選股教練 陳唯泰",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/e069a68a-6f7d-42d5-8155-a6fddbfe3206",
+      "date": "20261217",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2026-12-18T00:00:04.345698",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/e069a68a-6f7d-42d5-8155-a6fddbfe3206/rssFileVip.mp3?timestamp=1797496061276"
     }
   }
 }
