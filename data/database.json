@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T05:30:23.368213",
+  "last_updated": "2026-12-19T06:30:24.318069",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5027,6 +5027,17 @@
       "created_at": "2026-12-19T00:00:05.409597",
       "source": "podcast",
       "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/4ebcb3be-1a2e-4060-b091-9dc2f299ac4c/rssFileVip.mp3?timestamp=1797581623006"
+    },
+    "cG5FTuiVTAU": {
+      "id": "cG5FTuiVTAU",
+      "title": "Aldi vs Walmart: Who Is REALLY Cheaper? I Checked Every Receipt",
+      "url": "https://www.youtube.com/watch?v=cG5FTuiVTAU",
+      "date": "20261218",
+      "channel": "財女珍妮",
+      "status": "pending",
+      "created_at": "2026-12-19T06:30:18.816223",
+      "source": "youtube",
+      "audio_url": ""
     }
   }
 }
