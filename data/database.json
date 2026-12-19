@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T00:00:07.407167",
+  "last_updated": "2026-12-20T05:00:26.648304",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5036,6 +5036,17 @@
       "channel": "財女珍妮",
       "status": "analyzed",
       "created_at": "2026-12-19T06:30:18.816223",
+      "source": "youtube",
+      "audio_url": ""
+    },
+    "okDII8G-uvo": {
+      "id": "okDII8G-uvo",
+      "title": "EP724 | 🌧",
+      "url": "https://www.youtube.com/watch?v=okDII8G-uvo",
+      "date": "20261219",
+      "channel": "股癌",
+      "status": "pending",
+      "created_at": "2026-12-20T05:00:06.922760",
       "source": "youtube",
       "audio_url": ""
     }
