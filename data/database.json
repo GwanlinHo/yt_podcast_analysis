@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T06:30:25.348052",
+  "last_updated": "2026-12-22T00:00:04.987868",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5049,6 +5049,39 @@
       "created_at": "2026-12-20T05:00:06.922760",
       "source": "youtube",
       "audio_url": ""
+    },
+    "pc_a517baa9": {
+      "id": "pc_a517baa9",
+      "title": "EP1249｜反彈近5000點，外資放假、內資活躍局！資安、機器人接棒成為主流，CES展暖身，保持風險意識、關注新趨勢！ft.題材獵人 林漢偉",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/09be67ba-cb36-4deb-94ff-f78c944076b5",
+      "date": "20261221",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2026-12-22T00:00:02.678539",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/09be67ba-cb36-4deb-94ff-f78c944076b5/rssFileVip.mp3?timestamp=1797842139007"
+    },
+    "pc_ae56b96c": {
+      "id": "pc_ae56b96c",
+      "title": "589.【台股美股提款機】NAND 產業：2027 上半年消費性加速下滑，下半年企業級 SSD 轉向供需平衡",
+      "url": "https://open.firstory.fm/story/cmxvz0kvw071001rwdqoq4ld4",
+      "date": "20261220",
+      "channel": "財報狗",
+      "status": "pending",
+      "created_at": "2026-12-22T00:00:03.757337",
+      "source": "podcast",
+      "audio_url": "https://sw.soundon.fm/p/HHZK1T/m.cdn.firstory.me/track/clcftm46z000201z45w1c47fi/cmxvz0kvw071001rwdqoq4ld4/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclcftm46z000201z45w1c47fi%2Fcmxvz0kvw071101rwg8rpb1w9.mp3?v=1797778726278"
+    },
+    "pc_fa397e7a": {
+      "id": "pc_fa397e7a",
+      "title": "EP364. ANT 限制模型使用、Grok 4.8 何時來、軟體工程師的未來 | M觀點",
+      "url": "https://player.soundon.fm/p/b8f5a471-f4f7-4763-9678-65887beda63a/episodes/56747508-3a25-46cf-874a-c353d91ef140",
+      "date": "20261221",
+      "channel": "M觀點",
+      "status": "pending",
+      "created_at": "2026-12-22T00:00:04.987298",
+      "source": "podcast",
+      "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/56747508-3a25-46cf-874a-c353d91ef140/rssFileVip.mp3?timestamp=1797840603558"
     }
   }
 }
