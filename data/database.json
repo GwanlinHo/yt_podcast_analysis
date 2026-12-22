@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T06:30:25.306298",
+  "last_updated": "2026-12-23T00:00:06.293882",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5082,6 +5082,17 @@
       "created_at": "2026-12-22T00:00:04.987298",
       "source": "podcast",
       "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/56747508-3a25-46cf-874a-c353d91ef140/rssFileVip.mp3?timestamp=1797840603558"
+    },
+    "pc_0107ff47": {
+      "id": "pc_0107ff47",
+      "title": "EP1250｜美國晶片禁令過關，台股反應慢半拍？主流產業強恆強，載板、CCL、散熱哭泣，夢的智邦還是受了傷？ft.型男股神 陳威良",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/f3df151c-0610-445f-9b49-4d513f9717ff",
+      "date": "20261222",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2026-12-23T00:00:03.770487",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/f3df151c-0610-445f-9b49-4d513f9717ff/rssFileVip.mp3?timestamp=1797930913583"
     }
   }
 }
