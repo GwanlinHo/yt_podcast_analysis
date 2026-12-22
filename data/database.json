@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T05:00:25.813307",
+  "last_updated": "2026-12-23T05:04:53.948717",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5089,7 +5089,7 @@
       "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/f3df151c-0610-445f-9b49-4d513f9717ff",
       "date": "20261222",
       "channel": "兆華與股惑仔",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-23T00:00:03.770487",
       "source": "podcast",
       "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/f3df151c-0610-445f-9b49-4d513f9717ff/rssFileVip.mp3?timestamp=1797930913583"
@@ -5100,7 +5100,7 @@
       "url": "https://www.youtube.com/watch?v=1AlUUbO86R0",
       "date": "20261222",
       "channel": "財女珍妮",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-23T05:00:19.043673",
       "source": "youtube",
       "audio_url": ""
