@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T06:30:26.035025",
+  "last_updated": "2026-12-24T00:00:06.876156",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5104,6 +5104,17 @@
       "created_at": "2026-12-23T05:00:19.043673",
       "source": "youtube",
       "audio_url": ""
+    },
+    "pc_36135a87": {
+      "id": "pc_36135a87",
+      "title": "EP1251｜年底好難受，晶片法利空擴散，強勢股ASIC和機器人、弱勢股PCB都慘跌，難道沒價值嗎？獲利打7折還是不夠？ft.存股教父 股魚",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/8152c7c9-160e-452f-ab20-b7064298b3ef",
+      "date": "20261223",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2026-12-24T00:00:04.555717",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/8152c7c9-160e-452f-ab20-b7064298b3ef/rssFileVip.mp3?timestamp=1798017924213"
     }
   }
 }
