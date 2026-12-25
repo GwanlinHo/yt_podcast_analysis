@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T06:30:25.417614",
+  "last_updated": "2026-12-26T00:00:05.425198",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5137,6 +5137,28 @@
       "created_at": "2026-12-25T00:00:04.655768",
       "source": "podcast",
       "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/8b8c7f80-8757-4e36-b41a-4d93f8042eaf/rssFileVip.mp3?timestamp=1798101905028"
+    },
+    "pc_065ec491": {
+      "id": "pc_065ec491",
+      "title": "590.【財經時事放大鏡】Ada 讓機器人不再阿達",
+      "url": "https://open.firstory.fm/story/cmy1qlaws01qg01s9h2lf3wrm",
+      "date": "20261224",
+      "channel": "財報狗",
+      "status": "pending",
+      "created_at": "2026-12-26T00:00:04.178731",
+      "source": "podcast",
+      "audio_url": "https://sw.soundon.fm/p/HHZK1T/m.cdn.firstory.me/track/clcftm46z000201z45w1c47fi/cmy1qlaws01qg01s9h2lf3wrm/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclcftm46z000201z45w1c47fi%2Fcmy1qlaws01qh01s9c1hhdmoo.mp3?v=1798127391416"
+    },
+    "pc_7a0a7b5f": {
+      "id": "pc_7a0a7b5f",
+      "title": "EP365. 美國出口管制法案、Opus 5.6 & GPT-Ada、SPCX 談烏克蘭限速  | M觀點",
+      "url": "https://player.soundon.fm/p/b8f5a471-f4f7-4763-9678-65887beda63a/episodes/0caa9c05-2d5f-4be8-97e4-413a6eeba114",
+      "date": "20261224",
+      "channel": "M觀點",
+      "status": "pending",
+      "created_at": "2026-12-26T00:00:05.424568",
+      "source": "podcast",
+      "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/0caa9c05-2d5f-4be8-97e4-413a6eeba114/rssFileVip.mp3?timestamp=1798186013592"
     }
   }
 }
