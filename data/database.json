@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T05:00:25.990162",
+  "last_updated": "2026-12-27T05:11:27.305060",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5177,7 +5177,7 @@
       "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/221c9503-7667-45f7-aa6d-c899b5a35884",
       "date": "20261226",
       "channel": "兆華與股惑仔",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-27T00:00:03.768612",
       "source": "podcast",
       "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/221c9503-7667-45f7-aa6d-c899b5a35884/rssFileVip.mp3?timestamp=1798269150486"
@@ -5188,7 +5188,7 @@
       "url": "https://www.youtube.com/watch?v=WmJdcyST3Kg",
       "date": "20261226",
       "channel": "股癌",
-      "status": "pending",
+      "status": "analyzed",
       "created_at": "2026-12-27T05:00:05.328223",
       "source": "youtube",
       "audio_url": ""
