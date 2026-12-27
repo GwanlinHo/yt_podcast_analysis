@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T00:00:07.421205",
+  "last_updated": "2026-12-28T05:00:27.888921",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5190,6 +5190,17 @@
       "channel": "股癌",
       "status": "analyzed",
       "created_at": "2026-12-27T05:00:05.328223",
+      "source": "youtube",
+      "audio_url": ""
+    },
+    "9v8NljX_Mn4": {
+      "id": "9v8NljX_Mn4",
+      "title": "STOP Overpaying for GROCERIES! Use AI Before You Shop (But AVOID This TRAP)",
+      "url": "https://www.youtube.com/watch?v=9v8NljX_Mn4",
+      "date": "20261227",
+      "channel": "財女珍妮",
+      "status": "pending",
+      "created_at": "2026-12-28T05:00:20.311276",
       "source": "youtube",
       "audio_url": ""
     }
