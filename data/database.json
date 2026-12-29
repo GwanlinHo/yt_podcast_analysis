@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T05:02:36.496415",
+  "last_updated": "2026-12-30T05:30:27.355124",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5236,6 +5236,17 @@
       "created_at": "2026-12-30T00:00:04.379555",
       "source": "podcast",
       "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/a21bb466-1e4a-4b11-8e78-db4252ef8b9f/rssFileVip.mp3?timestamp=1798535796389"
+    },
+    "XOvR6JHC6Uk": {
+      "id": "XOvR6JHC6Uk",
+      "title": "7 Subscriptions DRAINING Your MONEY Every Month",
+      "url": "https://www.youtube.com/watch?v=XOvR6JHC6Uk",
+      "date": "20261229",
+      "channel": "財女珍妮",
+      "status": "pending",
+      "created_at": "2026-12-30T05:30:18.818781",
+      "source": "youtube",
+      "audio_url": ""
     }
   }
 }
