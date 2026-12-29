@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T06:30:26.744684",
+  "last_updated": "2026-12-30T00:00:06.851096",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5225,6 +5225,17 @@
       "created_at": "2026-12-29T00:00:05.852087",
       "source": "podcast",
       "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/694ac012-dc25-4d29-8447-b29afb361f89/rssFileVip.mp3?timestamp=1798446299918"
+    },
+    "pc_fa10e1a8": {
+      "id": "pc_fa10e1a8",
+      "title": "EP1255｜2026年的利空沒解決，但利多也沒消失，底就在這？新舊AI的抉擇，打3折的PCB、還是強恆強的資安、機器人？ft.操盤手 黃豐凱",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/a21bb466-1e4a-4b11-8e78-db4252ef8b9f",
+      "date": "20261229",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2026-12-30T00:00:04.379555",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/a21bb466-1e4a-4b11-8e78-db4252ef8b9f/rssFileVip.mp3?timestamp=1798535796389"
     }
   }
 }
