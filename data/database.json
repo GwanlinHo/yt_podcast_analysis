@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T06:35:50.022366",
+  "last_updated": "2027-01-01T00:00:05.983051",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5269,6 +5269,28 @@
       "created_at": "2026-12-31T05:00:05.728673",
       "source": "youtube",
       "audio_url": ""
+    },
+    "pc_68f01c52": {
+      "id": "pc_68f01c52",
+      "title": "EP1257｜咻一下過去的2026年，投資總是起起、落落落落？上漲產業每年不同，資金還是愛AI，2027年祝福大家拿到同花順！ft.選股教練 陳唯泰",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/7e395fa8-8b80-41ca-ba59-0b1163fd6f44",
+      "date": "20261231",
+      "channel": "兆華與股惑仔",
+      "status": "pending",
+      "created_at": "2027-01-01T00:00:03.684665",
+      "source": "podcast",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/7e395fa8-8b80-41ca-ba59-0b1163fd6f44/rssFileVip.mp3?timestamp=1798705824526"
+    },
+    "pc_9958186d": {
+      "id": "pc_9958186d",
+      "title": "EP367. 谷歌模型被駭了、ANT 繼續逆風、SemiAnalysis 2027 大預測  | M觀點",
+      "url": "https://player.soundon.fm/p/b8f5a471-f4f7-4763-9678-65887beda63a/episodes/253700e4-0d8d-4421-a170-d8fdb3b30c38",
+      "date": "20261231",
+      "channel": "M觀點",
+      "status": "pending",
+      "created_at": "2027-01-01T00:00:05.982400",
+      "source": "podcast",
+      "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/253700e4-0d8d-4421-a170-d8fdb3b30c38/rssFileVip.mp3?timestamp=1798705096501"
     }
   }
 }
