@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T06:30:27.551558",
+  "last_updated": "2027-01-02T00:00:05.555033",
   "videos": {
     "cnsLcRD2TMs": {
       "id": "cnsLcRD2TMs",
@@ -5291,6 +5291,17 @@
       "created_at": "2027-01-01T00:00:05.982400",
       "source": "podcast",
       "audio_url": "https://track.fstry.me/p/hr2cabaf/rss.soundon.fm/rssf/b8f5a471-f4f7-4763-9678-65887beda63a/feedurl/253700e4-0d8d-4421-a170-d8fdb3b30c38/rssFileVip.mp3?timestamp=1798705096501"
+    },
+    "pc_caa6e38a": {
+      "id": "pc_caa6e38a",
+      "title": "591.【財經時事放大鏡】回顧 2026＆2027 年展望",
+      "url": "https://open.firstory.fm/story/cmybrm1kn026f01v4ek3n2kmj",
+      "date": "20261231",
+      "channel": "財報狗",
+      "status": "pending",
+      "created_at": "2027-01-02T00:00:04.228282",
+      "source": "podcast",
+      "audio_url": "https://sw.soundon.fm/p/HHZK1T/m.cdn.firstory.me/track/clcftm46z000201z45w1c47fi/cmybrm1kn026f01v4ek3n2kmj/https%3A%2F%2Ffile.cdn.firstory.me%2FRecord%2Fclcftm46z000201z45w1c47fi%2Fcmybrm1kn026g01v4eyff50rm.mp3?v=1798733783462"
     }
   }
 }
